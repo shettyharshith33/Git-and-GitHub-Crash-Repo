@@ -1,1 +1,3 @@
 This is a file in the folder two and also now this text is the modified one.
+
+Added new stuffs
